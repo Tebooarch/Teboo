@@ -1,0 +1,4 @@
+{
+  "buildCommand": "python3 build.py || echo 'build.py no se pudo ejecutar: se publican las páginas ya generadas'",
+  "outputDirectory": "."
+}
