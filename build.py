@@ -45,7 +45,7 @@ T = {
   skip="Saltar al contenido",
   nav=["Equipo","Servicios","Proyectos","Cursos","Talleres","Contacto"], menu="Menú", close_menu="Cerrar",
   kicker="Terra + Bamboo",
-  h1="La mejor arquitectura<br>no domina el paisaje.<br><em>Forma parte de él.</em>",
+  h1="Construyendo con<br><em>la naturaleza</em>",
   hero_sub="Estudio de arquitectura y construcción en bambú y tierra · Colombia",
   hero_cta="Cuéntanos tu proyecto", credit="Taller en el guadual · vista de dron",
   who="Equipo",
